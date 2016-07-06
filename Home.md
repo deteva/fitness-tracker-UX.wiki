@@ -4,7 +4,7 @@ Fitness tracker Fitbit 리디자인 UX
 
     ① 스마트 밴드를 종일 차고 다닌다
     ② 헬스 트레이너에게 한번 PT 받는다
-
+[[images/wiki-home0.png]]
 
 
 
