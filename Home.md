@@ -32,5 +32,3 @@ Fitness tracker Fitbit 리디자인 UX
 > **pinpoint 2 : (UX를 입힌) 숫자가 헬스 트레이너보다 더 사람을 움직이게 한다**
 
 <br>
-
-Data를 Design Tech. Value
