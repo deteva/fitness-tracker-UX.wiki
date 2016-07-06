@@ -14,6 +14,7 @@ Fitness tracker Fitbit 리디자인 UX
 
 ![number or health trainer](https://cloud.githubusercontent.com/assets/4994740/16610186/a1b8bfee-4394-11e6-8184-99073db358c3.png)
 
+
 현재 Fitbit은 인기 있는 fitness tracker이다. 건강에 대한 관심과 사물 인터넷이 맞물린 제품이기 때문이다.
 
 * 최근 중고시장에 자주 보이는 제품으로, 많은 사람들이 `구매했으나 오랫동안 쓰지 않는 제품`임을 예측한다.
@@ -26,3 +27,7 @@ Fitness tracker Fitbit 리디자인 UX
 * fitness tracker는 사용자에게 움직임 현황 즉 `숫자`를 제공한다.
  
 > **pinpoint 2 :(UX를 입힌) 숫자가 헬스 트레이너보다 더 사람을 움직이게 한다**
+<br>
+<br>
+<br>
+<br>
