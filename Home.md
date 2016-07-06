@@ -7,7 +7,7 @@ Fitness tracker Fitbit 리디자인 UX
 
 ![tacker or health trainer](https://cloud.githubusercontent.com/assets/4994740/16610187/a1ba14c0-4394-11e6-8d50-9268f9095b81.png)
 
-조금 고민되는 사람을 위해, 살짝 다르게 질문한다.
+조금 고민되는 사람을 위해, 살짝 다르게 질문해본다.
 
     ① 하루동안 움직임을 숫자로 보여주는 앱
     ② 1시간동안 헬스 트레이너에게 직접 지도
