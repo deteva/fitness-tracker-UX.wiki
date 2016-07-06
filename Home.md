@@ -29,6 +29,6 @@ Fitness tracker Fitbit 리디자인 UX
 
 * fitness tracker는 사용자에게 움직임 현황 즉 `숫자`를 제공한다.
  
-> **pinpoint 2 :(UX를 입힌) 숫자가 헬스 트레이너보다 더 사람을 움직이게 한다**
+> **pinpoint 2 : (UX를 입힌) 숫자가 헬스 트레이너보다 더 사람을 움직이게 한다**
 
 <br>
