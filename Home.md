@@ -22,12 +22,12 @@ Fitness tracker Fitbit 리디자인 UX
   fitness tracker는 앞으로 덜 팔릴 것이라 단정지을 것인가?
   사람들은 항상 건강에 신경쓰므로, fitness tracker가 사람들이 더 많이 움직이도록 확실한 도움을 준다면, 많은 구매뿐만 아니라 오랫동안 쓰는 제품이      될 것이다.
 
-> **pinpoint 1 : 사람들이 오랫동안 사용하는 fitness tracker가 된다**
+> **pinpoint 1 : 유저가 오랫동안 사용하는 fitness tracker가 된다**
 
 <br>
 <br>
 
-* fitness tracker는 사용자에게 움직임 현황 즉 `숫자`를 제공한다.
+* fitness tracker는 유저에게 움직임 현황 즉 `숫자`를 제공한다.
  
 > **pinpoint 2 : (UX를 입힌) 숫자가 헬스 트레이너보다 더 사람을 움직이게 한다**
 
