@@ -3,8 +3,8 @@
  
 fitbit을 쓰는 `사용자 입장에서` 바라보며, 하나의 관점에서 벗어나 `전체 맥락을` 파악한다.
 
-`Who`
-`When`
+[Who](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)
+[When](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)
 `Where`
 `What`
 `Why`
