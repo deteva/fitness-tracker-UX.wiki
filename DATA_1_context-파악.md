@@ -9,6 +9,7 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며, 하나의 관점에서 �
 `What`
 `Why`
 `How`
+`How many/much`
 
 ### `who` user 누가 
 ***
