@@ -3,14 +3,13 @@
  
 fitbit을 쓰는 `사용자 입장에서` 바라보며, 하나의 관점에서 벗어나 `전체 맥락을` 파악한다.
 
-[Who](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#who-user-%EB%88%84%EA%B0%80)
-[When](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)
-[Where](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#where-context-of-use-%EC%96%B4%EB%94%94%EC%84%9C)
-[What](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#what-goal-%EB%AC%B4%EC%97%87%EC%9D%84)
-
-[How](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-task-flow-%EC%96%B4%EB%96%BB%EA%B2%8C)
-[Why](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#why-needmotivation--benefit-%EC%99%9C)
-[How many/much](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-manymuch-frequency-%EC%96%BC%EB%A7%88%EB%82%98)
+[Who](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#who-user-%EB%88%84%EA%B0%80)<br>
+[When](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)<br>
+[Where](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#where-context-of-use-%EC%96%B4%EB%94%94%EC%84%9C)<br>
+[What](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#what-goal-%EB%AC%B4%EC%97%87%EC%9D%84)<br>
+[Why](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#why-needmotivation--benefit-%EC%99%9C)<br>
+[How](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-task-flow-%EC%96%B4%EB%96%BB%EA%B2%8C)<br>
+[How many/much](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-manymuch-frequency-%EC%96%BC%EB%A7%88%EB%82%98)<br>
 [VS](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#fitbit-vs-mi-fit-%EB%B9%84%EA%B5%90)
 
 ### `who` user 누가 
@@ -141,6 +140,24 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며, 하나의 관점에서 �
 * 더 이상 스스로 '운동해야 하는데...' 이라는 자책을 안한다.
 * 멀리 떨어져 있어도 핏빗 챌린지로 서로 움직임을 공유, 경쟁함으로써 서로 연결됨을 느낀다
 
+### `why` need/motivation & benefit 왜 
+***
+**제품이 사용자에게 어떤 의미가 있는가**
+
+> 건강 
+* 말로만 건강을 챙기는 것이 아니라 실제로 건강해지는 행동과 직결되었다.
+
+> 시계 차듯
+* 스마트폰 앱:
+  측정하려면 움직이는 동안에는 스마트폰을 가지고 다녀한다. 스마트폰이 없을때 움직임이 측정되지 않아 하루 활동량이 온전히 반영하지 못한다.    
+* 핏빗은 기존 시계를 차는 행위와 같으므로 팔에 차고 다니는 행위가 유저에게 부담이 덜 된다. 부담이 적어 착용하는 시간이 길어지므로, 하루 활동량이 온전하게 반영된다.
+
+> 함께 운동을 하다 
+* 시간적, 물리적인 한계를 벗어나 지인과 운동을 함께 할 수 있는 가능성을 열었다. 서로 다른 공간에 있더라도 수치화된 운동을 매개로 메시지를 주고받음으로써 가능해졌다. 또한 지인뿐만 아니라, 운동 소셜 친구 범위가 전세계적으로 넓어졌다.  
+
+> 재미 
+* 장난감 같은 스마트 밴드
+
 ### `how` task flow 어떻게
 ***
 **사용자의 목적은 어떻게 달성되는가**
@@ -159,23 +176,6 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며, 하나의 관점에서 �
 * 센서로 측정되는 활동수치는 유저가 입력 불가능. 단 특정 피트니스 종목은 수동 입력 가능(ex.싸이클 1시간).
 * 직접 팔에 안차도 몸과 함께 이동하는 위치에 있다면 동일하게 측정됨. 단 심박수 제외(ex.가방, 호주머니).
 
-### `why` need/motivation & benefit 왜 
-***
-**제품이 사용자에게 어떤 의미가 있는가**
-
-> 건강 
-* 말로만 건강을 챙기는 것이 아니라 실제로 건강해지는 행동과 직결되었다.
-
-> 시계 차듯
-* 스마트폰 앱:
-  측정하려면 움직이는 동안에는 스마트폰을 가지고 다녀한다. 스마트폰이 없을때 움직임이 측정되지 않아 하루 활동량이 온전히 반영하지 못한다.    
-* 핏빗은 기존 시계를 차는 행위와 같으므로 팔에 차고 다니는 행위가 유저에게 부담이 덜 된다. 부담이 적어 착용하는 시간이 길어지므로, 하루 활동량이 온전하게 반영된다.
-
-> 함께 운동을 하다 
-* 시간적, 물리적인 한계를 벗어나 지인과 운동을 함께 할 수 있는 가능성을 열었다. 서로 다른 공간에 있더라도 수치화된 운동을 매개로 메시지를 주고받음으로써 가능해졌다. 또한 지인뿐만 아니라, 운동 소셜 친구 범위가 전세계적으로 넓어졌다.  
-
-> 재미 
-* 장난감 같은 스마트 밴드
 
 ### `how many/much` frequency 얼마나 
 ***
@@ -247,15 +247,3 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며, 하나의 관점에서 �
 
 * 음식섭취 수동입력이 번거로운 단점
 * 모니터가 있어 바로 수치를 확인할 수 있는 장점   
-
-
-
-
-
-
-
-
- 
-
-
-
