@@ -1,7 +1,7 @@
 5W1H + 1 method 목적
 -------------------------
  
-fitbit을 쓰는 `사용자 입장에서` 바라보며([context-aware services](http://geoawesomeness.com/wp-content/uploads/2012/06/Context-aware-and-LBS.jpg)), 하나의 관점에서 벗어나 `전체 맥락을` 파악한다.
+fitbit을 쓰는 `사용자 입장에서` 바라보며([context-aware services](http://geoawesomeness.com/wp-content/uploads/2012/06/Context-aware-and-LBS.jpg){:target="_blank"}), 하나의 관점에서 벗어나 `전체 맥락을` 파악한다.
 
 [Who](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#who-user-%EB%88%84%EA%B0%80)<br>
 [When](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)<br>
