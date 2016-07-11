@@ -11,6 +11,7 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며(<a href="http://geoawesom
 [How](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-task-flow-%EC%96%B4%EB%96%BB%EA%B2%8C)<br>
 [How many/much](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-manymuch-frequency-%EC%96%BC%EB%A7%88%EB%82%98)<br>
 [VS](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#fitbit-vs-mi-fit-%EB%B9%84%EA%B5%90)
+[summary]()
 
 ### `who` user 누가 
 ***
@@ -239,3 +240,9 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며(<a href="http://geoawesom
 
 * 음식섭취 수동입력이 번거로운 단점
 * 모니터가 있어 바로 수치를 확인할 수 있는 장점   
+
+
+### `summary` context 파악
+***
+**키워드 공통단어 추출**
+![wiki-data1_0](https://cloud.githubusercontent.com/assets/4994740/16721517/c979432a-477a-11e6-934b-2b73145e3c9d.png)
