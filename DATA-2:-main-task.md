@@ -1,11 +1,18 @@
 task analysis 목적
 -------------------------
 
-5W1H로 도출한 [핵심 컨텍스트 키워드](https://github.com/deteva/fitness-tracker-UX/wiki/DATA-1:-context-%ED%8C%8C%EC%95%85#summary-context-%ED%8C%8C%EC%95%85)에서 mental model과 tasks를 설정한다.
+**mental model과 tasks를 설정한다**
+> 근거 :5W1H에서 뽑은 [핵심 컨텍스트 키워드](https://github.com/deteva/fitness-tracker-UX/wiki/DATA-1:-context-%ED%8C%8C%EC%95%85#summary-context-%ED%8C%8C%EC%95%85) 
 
-mental model에서 2x2 metrix 도출한다. 4분면 영역을 기준으로 인터뷰 진행할 참가자를 선별한다.
+1. **mental model**로 관찰 대상자 유형 정의한다
+   
+  1.  2x2 metrix로 각 영역당 1명씩 인터뷰를 진행
 
-tasks에서 인터뷰 task항목을 만든다.
+2. **tasks**는 인터뷰 문항이 된다
+
+   
+
+
 
 <a href="https://en.wikipedia.org/wiki/Task_analysis" target="_blank">task analysis</a>개념을 그대로 사용하지 않는다. 
 
