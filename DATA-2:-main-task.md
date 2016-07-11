@@ -1,0 +1,14 @@
+task analysis 목적
+-------------------------
+
+5W1H로 도출한 [핵심 컨텍스트 키워드](https://github.com/deteva/fitness-tracker-UX/wiki/DATA-1:-context-%ED%8C%8C%EC%95%85#summary-context-%ED%8C%8C%EC%95%85)에서 mental model과 tasks를 설정한다.
+
+mental model에서 2x2 metrix 도출한다. 4분면 영역을 기준으로 인터뷰 진행할 참가자를 선별한다.
+
+tasks에서 인터뷰 task항목을 만든다.
+
+<a href="https://en.wikipedia.org/wiki/Task_analysis" target="_blank">task analysis</a>개념을 그대로 사용하지 않는다. 
+
+계층적 분석(HTA)방식에 힌트를 얻어 기존 서비스 정보구조 분석했고, Human tasks vs. Service tasks의 간격을 발견하는데 도움이 되었다. 
+
+사용자 태스크 속성을 인지적 관점(CTA)으로 보는 개념은 인터뷰 방법(issued-matrix)으로 활용하여 결정적인 이슈를 뽑는데 도움이 되었다.
