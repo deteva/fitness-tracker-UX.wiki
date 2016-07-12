@@ -5,20 +5,20 @@ fitbit을 쓰는 `사용자 입장에서` 바라보며(<a href="http://geoawesom
 
 [Who](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1:_context-%ED%8C%8C%EC%95%85#who-user-%EB%88%84%EA%B0%80)
 
-[When](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)
-<br>
-[Where](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#where-context-of-use-%EC%96%B4%EB%94%94%EC%84%9C)
-<br>
-[What](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#what-goal-%EB%AC%B4%EC%97%87%EC%9D%84)
-<br>
-[Why](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#why-needmotivation--benefit-%EC%99%9C)
-<br>
+[When](https://github.com/deteva/fitness-tracker-UX/wiki/DATA-1:-context-%ED%8C%8C%EC%95%85#when-context-of-use-%EC%96%B8%EC%A0%9C)
+
+[Where](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1:_context-%ED%8C%8C%EC%95%85#where-context-of-use-%EC%96%B4%EB%94%94%EC%84%9C)
+
+[What](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1:_context-%ED%8C%8C%EC%95%85#what-goal-%EB%AC%B4%EC%97%87%EC%9D%84)
+
+[Why](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1:_context-%ED%8C%8C%EC%95%85#why-needmotivation--benefit-%EC%99%9C)
+
 [How](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-task-flow-%EC%96%B4%EB%96%BB%EA%B2%8C)
-<br>
-[How many/much](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1_context-%ED%8C%8C%EC%95%85#how-manymuch-frequency-%EC%96%BC%EB%A7%88%EB%82%98)
-<br>
+
+[How many/much](https://github.com/deteva/fitness-tracker-UX/wiki/DATA_1:_context-%ED%8C%8C%EC%95%85#how-manymuch-frequency-%EC%96%BC%EB%A7%88%EB%82%98)
+
 [VS](https://github.com/deteva/fitness-tracker-UX/wiki/DATA-1:-context-%ED%8C%8C%EC%95%85#fitbit-vs-mi-fit-%EB%B9%84%EA%B5%90)
-<br>
+
 [summary](https://github.com/deteva/fitness-tracker-UX/wiki/DATA-1:-context-%ED%8C%8C%EC%95%85#summary-context-%ED%8C%8C%EC%95%85)
 
 ### `who` user 누가 
