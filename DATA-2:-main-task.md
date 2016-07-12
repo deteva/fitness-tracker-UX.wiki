@@ -6,9 +6,18 @@ task analysis 목적
 
 1. **mental model**로 관찰 대상자 유형 정의한다
    
-  1.  2x2 metrix로 각 영역당 1명씩 인터뷰를 진행
+  1.  2x2 matrix로 각 영역당 1명씩 인터뷰를 진행
 
 2. **tasks**는 인터뷰 문항이 된다
+
+  1. 5W1H에서 `Human tasks`를 분석한다
+
+  2. 기존 서비스 정보구조와 [5W1H]()(문제가 발생한 상황)에서 `Service tasks`를 분석한다
+    * <a href="http://www.uxmatters.com/mt/archives/2010/02/hierarchical-task-analysis.php" target="_blank">HTA</a>(Hierarchical Task Analysis)의 정보계층 시각화와 subtasks 차용
+
+  3. `Human tasks vs. Service tasks`를 비교하면서 인터뷰 항목인 main tasks 도출한다
+    * <a href="http://grouplab.cpsc.ucalgary.ca/saul/hci_topics/taxonomy.html" target="_blank">Human-machine fit and adaptation, 1-1c</a>개념 차용
+
 
    
 
