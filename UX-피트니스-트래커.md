@@ -1,2 +1,1 @@
 # 숫자. 헬스 트레이너보다 더 사람을 움직이게 하다
-<iframe width="600" height="400" frameborder="0" src="https://www.mindmeister.com/maps/public_map_shell/729643841/fitness-tracker-issues?width=600&height=400&z=auto&t=DtmGlth06u&no_share=1&no_logo=1" scrolling="no" style="overflow: hidden; margin-bottom: 5px;">Your browser is not able to display frames. Please visit <a href="https://www.mindmeister.com/729643841/fitness-tracker-issues?t=DtmGlth06u" target="_blank">fitness-tracker-issues</a> on MindMeister.</iframe>
